@@ -40,3 +40,5 @@ htmlcov/
 
 # Local CI/CD summary
 ci_cd.md
+
+backups/
